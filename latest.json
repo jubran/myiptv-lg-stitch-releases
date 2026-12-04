@@ -1,12 +1,12 @@
 {
-  "build": 29939739,
-  "version": "1.4.0",
-  "notes": "Updates now come from GitHub",
+  "build": 29939770,
+  "version": "1.4.1",
+  "notes": "Cushion for movies and series",
   "minShell": 1,
   "files": {
     "app.js": {
-      "size": 776899,
-      "sha256": "58724d5017f43121f9c0ec23ca33a322b0f211ccf2897abe1731c7c60b36fbb6"
+      "size": 777419,
+      "sha256": "4f0eec0cf7429ca9937724ebd40363737cd58d2a9e6fafcf11dcf718bea4c74b"
     },
     "app.css": {
       "size": 22251,
