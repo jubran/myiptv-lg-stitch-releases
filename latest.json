@@ -1,0 +1,16 @@
+{
+  "build": 29939739,
+  "version": "1.4.0",
+  "notes": "Updates now come from GitHub",
+  "minShell": 1,
+  "files": {
+    "app.js": {
+      "size": 776899,
+      "sha256": "58724d5017f43121f9c0ec23ca33a322b0f211ccf2897abe1731c7c60b36fbb6"
+    },
+    "app.css": {
+      "size": 22251,
+      "sha256": "2f1b3320700931192f82ff6b20bc08a591dd04a151b2baffbd5e82ac165fe4a8"
+    }
+  }
+}
