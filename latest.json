@@ -1,12 +1,12 @@
 {
-  "build": 29939770,
-  "version": "1.4.1",
-  "notes": "Cushion for movies and series",
+  "build": 29939776,
+  "version": "1.4.2",
+  "notes": "Files: quick resume after a cut",
   "minShell": 1,
   "files": {
     "app.js": {
-      "size": 777419,
-      "sha256": "4f0eec0cf7429ca9937724ebd40363737cd58d2a9e6fafcf11dcf718bea4c74b"
+      "size": 777743,
+      "sha256": "4c20afc211df32b4fc4b2b363e94af11d7a44317ab5774f2885a0ba8a3831ba4"
     },
     "app.css": {
       "size": 22251,
